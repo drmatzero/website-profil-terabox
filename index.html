@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="description" content="Personal photo and video gallery" />
+    <title>Jikey colecttion</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Beranda">
+        <span class="brand-mark">M</span><span id="brand-name">Jikey</span>
+      </a>
+      <span class="header-note">PERSONAL GALLERY</span>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="eyebrow">WELCOME TO MY SPACE</p>
+        <h1>My <span>Gallery.</span></h1>
+        <p class="intro-copy">"Whenever the night gets cold and lonely, come to me, Babe. All my private photos and videos are waiting right here just for you.".</p>
+      </section>
+
+      <section class="gallery-section" aria-label="Galeri foto">
+        <div class="section-heading">
+          <div><p class="eyebrow">COLLECTION</p><h2>Photo Gallery</h2></div>
+          <span id="item-count" class="count">0 ITEMS</span>
+        </div>
+        <div id="gallery" class="gallery-grid" aria-live="polite">
+          <p class="state-message">Memuat galeri…</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span id="footer-name">Jikey</span>
+      <span>© <span id="year"></span> — All rights reserved</span>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
